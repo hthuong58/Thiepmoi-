@@ -1,0 +1,82 @@
+/* Extracted styles from index.html */
+:root {
+    --color-red: #8B0000;
+    --color-cream: #FFFDD0;
+    --color-text: #000000;
+    --color-background: #F5F5DC;
+    --font-main: 'Dancing Script', cursive;
+    --font-secondary: 'Great Vibes', cursive;
+    --font-default: 'Times New Roman', Times, serif;
+}
+body {
+    font-family: var(--font-default);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+.invitation-card {
+    max-width: 650px; 
+    margin: 20px auto;
+    border: 5px solid var(--color-red); 
+    padding: 20px;
+    background-color: var(--color-cream);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    outline: 5px dashed #FFD700; 
+    outline-offset: -15px; 
+}
+.invitation-text {
+    font-family: var(--font-secondary);
+    font-size: 1.5em; 
+    color: var(--color-red);
+    margin: 10px 0 20px; 
+}
+.couple-names { font-family: var(--font-main); color: var(--color-red); font-size: 3.5em; margin: 10px 0; line-height: 1.1; }
+.divider { font-family: var(--font-default); color: var(--color-red); font-size: 1.5em; font-weight: bold; }
+h2, h3, .quote-text, .thanks-note, .wedding-date { font-family: var(--font-secondary); color: var(--color-red); }
+.wedding-date { font-size: 2.2em; margin: 15px 0 20px; font-weight: bold; }
+.wedding-date strong {
+    font-weight: 700; 
+}
+.guest-name-full {
+    font-family: var(--font-default); 
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+/* CSS ẢNH CHÍNH (Sử dụng URL Placeholder) */
+.photo-section {
+    height: 789px;
+    width: 90%;
+    margin: 10px auto;
+    border: 2px solid var(--color-red);
+    /* VỊ TRÍ 1: DÁN URL CÔNG KHAI CỦA ẢNH CHÍNH VÀO ĐÂY */
+    background-image: url('./images/anh1.jpg'); 
+    
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+.photo-section.small-photos img {
+    width: 45%; max-height: 250px; object-fit: cover; margin: 10px 0; border: 2px solid var(--color-red);
+}
+.rsvp-form { background-color: #F8F8FF; padding: 20px; margin-top: 30px; border-top: 3px dashed var(--color-red); }
+.rsvp-form label { display: block; margin-top: 10px; }
+.rsvp-form button { background-color: var(--color-red); color: white; padding: 10px 20px; border: none; cursor: pointer; font-size: 1.1em; font-family: var(--font-default); }
+.quote { margin: 20px 0; padding: 10px; border-left: 5px solid var(--color-red); background-color: #FAFAEE; }
+.quote-text { font-style: italic; font-size: 1.5em; }
+.thanks-note { font-size: 1.5em; margin-top: 30px; }
+
+.photo-section {
+    overflow: hidden;
+    position: relative;
+}
+.photo-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    margin: 0 auto;
+}
